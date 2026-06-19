@@ -10,9 +10,9 @@ Unlock WKWebView's native refresh rate on macOS for Tauri v2 apps. This plugin d
 ### Global
 
 ```rust
-tauri::Builder::default ()
-.plugin(tauri_plugin_macos_refresh_rate::init())
-.run(tauri::generate_context!()) ?;
+tauri::Builder::default()
+  .plugin(tauri_plugin_macos_refresh_rate::init())
+  .run(tauri::generate_context!())?;
 ```
 
 ### Per webview
